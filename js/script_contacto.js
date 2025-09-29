@@ -39,6 +39,11 @@ document.addEventListener('DOMContentLoaded', function() {
             if (primerCampoVacio) {
                 primerCampoVacio.elemento.focus();
             }
-        } 
+        } else {
+            e.preventDefault();
+            alert("¡Gracias por tu mensaje, " + nombreInput.value + "!");
+            formulario.reset();
+        }
+        
     });
 });
